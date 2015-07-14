@@ -11,5 +11,6 @@ ButterKnife - View Injections
 Design:22.2.0 - Material Design
 
 RecyclerView:22.2.0 - RecyclerView
+
 CardView:22.2.0 - CardView
 
