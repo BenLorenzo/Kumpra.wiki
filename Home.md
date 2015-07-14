@@ -1,4 +1,4 @@
-Welcome to the Kumpra wiki!
+**Welcome to the Kumpra wiki!**
 
 A mobile application for Shopping/Grocery and share what are the things you want to purchase via social media. This project uses the Model View Presenter (MVP) Design Pattern.
 
@@ -14,3 +14,4 @@ RecyclerView:22.2.0 - RecyclerView
 
 CardView:22.2.0 - CardView
 
+![](file:///C:/Users/Dev/Pictures/Screenshot_2015-07-15-00-57-23.png)
